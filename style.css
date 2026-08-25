@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #cfaa7e;
+    color: #69400a;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #57240c;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* MENU */
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* DESTAQUE */
+
+.destaque {
+    background-color: #fffefd;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.destaque h2 {
+    color: #3f1f04;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.destaque p {
+    font-size: 19px;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* BOTÃO */
+
+button {
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    background-color: #773b0a;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #442e06;
+}
+
+/* SEÇÕES */
+
+section {
+    background-color: rgb(255, 255, 255);
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+section h2,
+aside h2 {
+    color: #886531;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+section p {
+    font-size: 17px;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 220px;
+    background-color: #ffe9b9;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #471a05;
+}
+
+.card h3 {
+    color: #4b3506;
+    margin-bottom: 10px;
+}
+
+/* LISTA */
+
+ul {
+    margin-top: 15px;
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* PATROCINADORES */
+
+aside {
+    background-color: #ffdeb3;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.patrocinadores {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.patrocinadores span {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #442901;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* CELULAR */
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .destaque h2 {
+        font-size: 26px;
+    }
+}
